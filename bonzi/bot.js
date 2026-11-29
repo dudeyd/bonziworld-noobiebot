@@ -34,7 +34,7 @@ const prefix = "%";
 let slowdown = false;
 const WORD_FILTER = {
     enabled: true,
-    words: ["nigr", "nige", "nighr", "nigher", "nigha", "nigger", "nigga", "nigker", "nigka", "nickgurr", "nigur", "irape", "iraipe", "iraip", "jew", "dzu", "cum", "fag", "tard", "penis", "cock", "dick", "pussy", "pousai", "sex","groom","fetish","femboi","noiergoierr"],
+    words: ["nigr", "nige", "nigo", "nighr", "nigher", "nigha", "nigger", "nigga", "nigker", "nigka", "nickgurr", "nigur", "irape", "iraipe", "iraip", "jew", "dzu", "cum", "fag", "tard", "penis", "cock", "dick", "pussy", "pousai", "sex","groom","fetish","femboi","noiergoierr"],
     replacement: "Fuck off with your attempts."
 };
 function replaceFilteredWords(text) {
