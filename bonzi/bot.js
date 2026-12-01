@@ -123,7 +123,7 @@ const otherUserNukes = [
         ];
 function sendMsg(msg) {
     setTimeout(() => {
-        lebot.sock.emit("talk", { text: msg });
+        lebot.sock.emit("talk", { text: msg.replaceAll("\u200D","") });
     }, 200);
 }
 function botcmd(str) {
@@ -328,7 +328,7 @@ if (text.startsWith(prefix + "gibberish")) {
         const gibberishlang = ["[[_^_cmn]]", "[[_^_vi]]", "[[_^_en]]", "[[_^_es]]", "[[_^_fr]]", "[[_^_de]]", "[[_^_it]]", "[[_^_pt]]", "[[_^_ru]]", "[[_^_ja]]", "[[_^_ko]]", "[[_^_zh]]", "[["];
 const gibberishmessage = ["h@x du da de d3!", "tygtyty@", "@plle p0i", "sal@d@", "Hs @e", "p03 ere mu", "ooer nooer", "i?", "r0RRRR", "b0303er n030303r"];
         sendMsg(gibberishlang[Math.floor(Math.random() * gibberishlang.length)] + " " + gibberishmessage[Math.floor(Math.random() * gibberishmessage.length)]);
-    }
+}
     if (text.startsWith(prefix + "stfu")) {
      if (lockcmd === true) {
      sendMsg("")
