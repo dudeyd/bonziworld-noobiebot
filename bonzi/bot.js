@@ -154,6 +154,7 @@ function useBot(text) {
 	if (text.startsWith(prefix) && slowdown) return sendMsg("please wait 6 seconds before using the bot");
 	if (text === prefix + "lockdown" && botUser === hostID) {lockdown = !lockdown}
 	if (lockdown === true)return;
+	if (text.startsWith(prefix + "name")) return botcmd(`name ${text.substring(prefix.length + 4).trim()}`);
 	if (botUser === lebot.guid) return;
 	if (!text.startsWith(prefix)) return wordsSaidByOtherUsers = wordsSaidByOtherUsers.concat(text.trim().substring(0, 500).replaceAll("butt","ass").split(" "));
 	if (kicks.includes(botUser) && text.startsWith(prefix)) return botreply("you were removed from the bot", botSees.get(botUser).name, text);
