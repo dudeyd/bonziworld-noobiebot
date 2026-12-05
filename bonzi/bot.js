@@ -191,7 +191,7 @@ function useBot(text) {
    if (text === prefix + "restore") {
         botcmd(`color green`);
         botcmd(`hat headphones${botSees.get(lebot.guid).runlevel > 0 ? " dank scarf" : ""}`);
-        botcmd(`name ${botname} 〈${prefix}help〉`);
+        botcmd(`name ${botname} \〈${prefix}help\〉`);
     }
 
     if (text.startsWith(prefix + "roast")) {
@@ -459,7 +459,7 @@ quotes.push({"guid": data.guid, "text": data.text, "time": Date(Date.now()).toSt
 lebot.sock.on("disconnect", () => {
 speak.play("NoobieBot disconnected");
 });
-lebot.sock.on("connect", (data) => {lebot.sock.emit("login", {name: `${botname} 〈${prefix}help〉`,room: login_room.value,});})
+lebot.sock.on("connect", (data) => {lebot.sock.emit("login", {name: `${botname} \〈${prefix}help\〉`,room: login_room.value,});})
 socket.on("room", (data) => {hostID = data.you;socketNotListeningToBotRoom = false;});
 lebot.sock.on("blessed", botBlessedAvatar);
 lebot.sock.on("fling", (data) => {
